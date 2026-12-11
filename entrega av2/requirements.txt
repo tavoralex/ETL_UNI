@@ -1,6 +1,0 @@
-pandas==3.0.6
-pyspark==4.3.0
-prefect==3.9.1
-SQLAlchemy==2.1.5
-psycopg2-binary==2.9.13
-python-dotenv==1.2.4
